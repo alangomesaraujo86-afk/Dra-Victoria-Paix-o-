@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - Consulta Psicológica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .card-shadow { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-6">
+                <div class="inline-flex items-center justify-center w-24 h-24 bg-white bg-opacity-20 rounded-full mb-4">
+                    <div class="text-6xl font-bold text-white">Ψ</div>
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Dra. Victoria Paixão</h1>
+            <p class="text-xl md:text-2xl font-light mb-2">Clínica de Psicologia</p>
+            <p class="text-lg opacity-90">CRP 06/123456</p>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-6 py-12">
+        <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+            <!-- Informações -->
+            <div class="space-y-8">
+                <div class="bg-white rounded-2xl p-8 card-shadow">
+                    <h2 class="text-2xl font-semibold text-gray-800 mb-6">Sobre o Atendimento</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-1">
+                                <svg class="w-3 h-3 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800">Terapia Individual</h3>
+                                <p class="text-gray-600 text-sm">Atendimento personalizado para adultos</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-1">
+                                <svg class="w-3 h-3 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800">Modalidades</h3>
+                                <p class="text-gray-600 text-sm">Presencial e online</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-blue-100 rounded-full flex items-center justify-center mt-1">
+                                <svg class="w-3 h-3 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-medium text-gray-800">Duração</h3>
+                                <p class="text-gray-600 text-sm">50 minutos por sessão</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 card-shadow">
+                    <h2 class="text-2xl font-semibold text-gray-800 mb-6">Especialidades</h2>
+                    <div class="grid grid-cols-1 gap-3">
+                        <div class="bg-purple-50 rounded-lg p-4">
+                            <h3 class="font-medium text-purple-800">Ansiedade e Depressão</h3>
+                        </div>
+                        <div class="bg-blue-50 rounded-lg p-4">
+                            <h3 class="font-medium text-blue-800">Relacionamentos</h3>
+                        </div>
+                        <div class="bg-green-50 rounded-lg p-4">
+                            <h3 class="font-medium text-green-800">Autoestima</h3>
+                        </div>
+                        <div class="bg-orange-50 rounded-lg p-4">
+                            <h3 class="font-medium text-orange-800">Estresse e Burnout</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 card-shadow">
+                    <h2 class="text-2xl font-semibold text-gray-800 mb-6">Contato</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">(11) 97822-7919</p>
+                                <p class="text-sm text-gray-600">WhatsApp disponível</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">victoria.paixao@gmail.com</p>
+                                <p class="text-sm text-gray-600">Resposta em até 24h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Abas de Navegação -->
+            <div class="bg-white rounded-2xl card-shadow overflow-hidden">
+                <div class="flex border-b border-gray-200">
+                    <button id="tabAgendar" class="flex-1 py-4 px-6 text-center font-medium text-blue-600 bg-blue-50 border-b-2 border-blue-600 transition-colors">
+                        Agendar Consulta
+                    </button>
+                    <button id="tabAcompanhar" class="flex-1 py-4 px-6 text-center font-medium text-gray-600 hover:text-blue-600 hover:bg-gray-50 transition-colors">
+                        Acompanhar Agendamento
+                    </button>
+                </div>
+
+                <!-- Conteúdo Agendar -->
+                <div id="contentAgendar" class="p-8">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-2">Agende sua Consulta</h2>
+                        <p class="text-gray-600">Preencha os dados abaixo e entraremos em contato</p>
+                    </div>
+
+                    <form id="agendamentoForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Nome Completo *</label>
+                                <input type="text" id="nome" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Telefone *</label>
+                                <input type="tel" id="telefone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">E-mail *</label>
+                            <input type="email" id="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Data Preferida *</label>
+                                <input type="date" id="data" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Horário Preferido *</label>
+                                <select id="horario" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                    <option value="">Selecione um horário</option>
+                                    <option value="08:00">08:00</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                    <option value="18:00">18:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Modalidade *</label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <label class="flex items-center p-4 border border-gray-300 rounded-lg cursor-pointer hover:bg-gray-50 transition-colors">
+                                    <input type="radio" name="modalidade" value="presencial" required class="mr-3 text-blue-600">
+                                    <div>
+                                        <div class="font-medium text-gray-800">Presencial</div>
+                                        <div class="text-sm text-gray-600">No consultório</div>
+                                    </div>
+                                </label>
+                                <label class="flex items-center p-4 border border-gray-300 rounded-lg cursor-pointer hover:bg-gray-50 transition-colors">
+                                    <input type="radio" name="modalidade" value="online" required class="mr-3 text-blue-600">
+                                    <div>
+                                        <div class="font-medium text-gray-800">Online</div>
+                                        <div class="text-sm text-gray-600">Por videochamada</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Motivo da Consulta</label>
+                            <textarea id="motivo" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all" placeholder="Descreva brevemente o que te trouxe até aqui (opcional)"></textarea>
+                        </div>
+
+                        <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 text-yellow-600 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                                </svg>
+                                <div>
+                                    <h3 class="font-medium text-yellow-800">Demonstração</h3>
+                                    <p class="text-sm text-yellow-700">Este é um formulário de demonstração. Os dados não serão enviados para um sistema real.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold py-4 px-6 rounded-lg hover:from-blue-600 hover:to-cyan-600 transform hover:scale-105 transition-all duration-200 shadow-lg">
+                            Solicitar Agendamento
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Conteúdo Acompanhar -->
+                <div id="contentAcompanhar" class="p-8 hidden">
+                    <div class="text-center mb-8">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-2">Acompanhar Agendamento</h2>
+                        <p class="text-gray-600">Digite seu protocolo para consultar o status da sua consulta</p>
+                    </div>
+
+                    <form id="acompanharForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Número do Protocolo *</label>
+                            <input type="text" id="protocoloBusca" required placeholder="Ex: PSI123456" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                            <p class="text-sm text-gray-500 mt-2">O protocolo foi enviado por email após o agendamento</p>
+                        </div>
+
+                        <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                            <h4 class="font-medium text-blue-800 mb-2">🧪 Protocolos para Teste:</h4>
+                            <div class="flex flex-wrap gap-2 mb-3">
+                                <button type="button" onclick="testarProtocolo('PSI123456')" class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full hover:bg-blue-200 transition-colors">
+                                    PSI123456
+                                </button>
+                                <button type="button" onclick="testarProtocolo('PSI789012')" class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full hover:bg-green-200 transition-colors">
+                                    PSI789012
+                                </button>
+                                <button type="button" onclick="mostrarTodosProtocolos()" class="text-xs bg-green-100 text-green-700 px-3 py-1 rounded-full hover:bg-green-200 transition-colors">
+                                    Ver Todos
+                                </button>
+                            </div>
+                            <div class="border-t border-blue-200 pt-3">
+                                <button type="button" onclick="criarAgendamentoTeste()" class="text-xs bg-purple-100 text-purple-700 px-3 py-1 rounded-full hover:bg-purple-200 transition-colors">
+                                    🔧 Criar Agendamento de Teste
+                                </button>
+                                <button type="button" onclick="limparTodosAgendamentos()" class="text-xs bg-red-100 text-red-700 px-3 py-1 rounded-full hover:bg-red-200 transition-colors ml-2">
+                                    🗑️ Limpar Todos
+                                </button>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-cyan-500 text-white font-semibold py-4 px-6 rounded-lg hover:from-blue-600 hover:to-cyan-600 transform hover:scale-105 transition-all duration-200 shadow-lg">
+                            Consultar Agendamento
+                        </button>
+                    </form>
+
+                    <!-- Resultado da Busca -->
+                    <div id="resultadoBusca" class="hidden mt-8">
+                        <!-- Conteúdo será inserido dinamicamente -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sistema de armazenamento de agendamentos
+        function carregarAgendamentos() {
+            try {
+                const saved = localStorage.getItem('agendamentos');
+                if (saved) {
+                    const dados = JSON.parse(saved);
+                    console.log('📂 Agendamentos carregados do localStorage:', Object.keys(dados));
+                    return dados;
+                } else {
+                    console.log('📂 Criando dados iniciais...');
+                    return criarDadosIniciais();
+                }
+            } catch (error) {
+                console.error('❌ Erro ao carregar agendamentos:', error);
+                return criarDadosIniciais();
+            }
+        }
+
+        function criarDadosIniciais() {
+            const exemplos = {
+                'PSI123456': {
+                    protocolo: 'PSI123456',
+                    nome: 'Maria Silva',
+                    data: '2024-01-15',
+                    horario: '14:00',
+                    modalidade: 'presencial',
+                    status: 'confirmado',
+                    telefone: '(11) 99999-9999',
+                    email: 'maria@email.com',
+                    dataCriacao: new Date().toISOString()
+                },
+                'PSI789012': {
+                    protocolo: 'PSI789012',
+                    nome: 'João Santos',
+                    data: '2024-01-20',
+                    horario: '10:00',
+                    modalidade: 'online',
+                    status: 'pendente',
+                    telefone: '(11) 88888-8888',
+                    email: 'joao@email.com',
+                    dataCriacao: new Date().toISOString()
+                }
+            };
+            
+            try {
+                localStorage.setItem('agendamentos', JSON.stringify(exemplos));
+                console.log('✅ Dados iniciais salvos:', Object.keys(exemplos));
+            } catch (error) {
+                console.error('❌ Erro ao salvar dados iniciais:', error);
+            }
+            
+            return exemplos;
+        }
+
+        let agendamentos = carregarAgendamentos();
+
+        // Função para salvar agendamentos no localStorage
+        function salvarAgendamentos() {
+            try {
+                const dadosParaSalvar = JSON.stringify(agendamentos);
+                localStorage.setItem('agendamentos', dadosParaSalvar);
+                
+                // Verificação imediata
+                const verificacao = localStorage.getItem('agendamentos');
+                if (verificacao) {
+                    const dadosVerificados = JSON.parse(verificacao);
+                    console.log('✅ Agendamentos salvos com sucesso:', Object.keys(dadosVerificados));
+                    return true;
+                } else {
+                    console.error('❌ Falha na verificação do salvamento');
+                    return false;
+                }
+            } catch (error) {
+                console.error('❌ Erro ao salvar agendamentos:', error);
+                return false;
+            }
+        }
+
+        // Função para adicionar novo agendamento
+        function adicionarAgendamento(protocolo, dados) {
+            console.log('🔄 Adicionando agendamento:', protocolo);
+            
+            try {
+                // Garantir que os agendamentos estão carregados
+                if (!agendamentos || typeof agendamentos !== 'object') {
+                    console.log('🔄 Recarregando agendamentos...');
+                    agendamentos = carregarAgendamentos();
+                }
+                
+                // Criar o novo agendamento
+                const novoAgendamento = {
+                    protocolo: protocolo,
+                    nome: dados.nome,
+                    data: dados.data,
+                    horario: dados.horario,
+                    modalidade: dados.modalidade,
+                    status: 'pendente',
+                    telefone: dados.telefone,
+                    email: dados.email,
+                    motivo: dados.motivo || '',
+                    dataCriacao: new Date().toISOString()
+                };
+                
+                // Adicionar ao objeto
+                agendamentos[protocolo] = novoAgendamento;
+                console.log('📝 Agendamento criado:', novoAgendamento);
+                
+                // Salvar e verificar
+                const salvouComSucesso = salvarAgendamentos();
+                if (!salvouComSucesso) {
+                    throw new Error('Falha ao salvar no localStorage');
+                }
+                
+                // Verificação final
+                const dadosAtualizados = carregarAgendamentos();
+                if (!dadosAtualizados[protocolo]) {
+                    throw new Error('Agendamento não encontrado após salvamento');
+                }
+                
+                console.log('✅ Agendamento adicionado e verificado:', protocolo);
+                console.log('📊 Total de agendamentos:', Object.keys(dadosAtualizados).length);
+                
+                return true;
+                
+            } catch (error) {
+                console.error('❌ Erro ao adicionar agendamento:', error);
+                throw error;
+            }
+        }
+
+        // Controle das abas
+        document.getElementById('tabAgendar').addEventListener('click', function() {
+            switchTab('agendar');
+        });
+
+        document.getElementById('tabAcompanhar').addEventListener('click', function() {
+            switchTab('acompanhar');
+        });
+
+        function switchTab(tab) {
+            const tabAgendar = document.getElementById('tabAgendar');
+            const tabAcompanhar = document.getElementById('tabAcompanhar');
+            const contentAgendar = document.getElementById('contentAgendar');
+            const contentAcompanhar = document.getElementById('contentAcompanhar');
+
+            if (tab === 'agendar') {
+                tabAgendar.className = 'flex-1 py-4 px-6 text-center font-medium text-blue-600 bg-blue-50 border-b-2 border-blue-600 transition-colors';
+                tabAcompanhar.className = 'flex-1 py-4 px-6 text-center font-medium text-gray-600 hover:text-blue-600 hover:bg-gray-50 transition-colors';
+                contentAgendar.classList.remove('hidden');
+                contentAcompanhar.classList.add('hidden');
+            } else {
+                tabAcompanhar.className = 'flex-1 py-4 px-6 text-center font-medium text-blue-600 bg-blue-50 border-b-2 border-blue-600 transition-colors';
+                tabAgendar.className = 'flex-1 py-4 px-6 text-center font-medium text-gray-600 hover:text-blue-600 hover:bg-gray-50 transition-colors';
+                contentAcompanhar.classList.remove('hidden');
+                contentAgendar.classList.add('hidden');
+            }
+        }
+
+        // Definir data mínima como hoje
+        document.getElementById('data').min = new Date().toISOString().split('T')[0];
+
+        // Formatação do telefone
+        document.getElementById('telefone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length <= 11) {
+                value = value.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+                if (value.length < 14) {
+                    value = value.replace(/(\d{2})(\d{4})(\d{4})/, '($1) $2-$3');
+                }
+                e.target.value = value;
+            }
+        });
+
+        // Submissão do formulário de agendamento
+        document.getElementById('agendamentoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                nome: document.getElementById('nome').value,
+                telefone: document.getElementById('telefone').value,
+                email: document.getElementById('email').value,
+                data: document.getElementById('data').value,
+                horario: document.getElementById('horario').value,
+                modalidade: document.querySelector('input[name="modalidade"]:checked').value,
+                motivo: document.getElementById('motivo').value
+            };
+
+            // Gerar protocolo único e garantir que seja único
+            let protocolo;
+            let tentativas = 0;
+            
+            // Recarregar dados antes de gerar protocolo
+            agendamentos = carregarAgendamentos();
+            
+            do {
+                const timestamp = Date.now().toString();
+                const random = Math.floor(Math.random() * 10000).toString().padStart(4, '0');
+                protocolo = 'PSI' + timestamp.slice(-6) + random.slice(-3);
+                tentativas++;
+                
+                console.log(`🎲 Tentativa ${tentativas}: Protocolo gerado: ${protocolo}`);
+                
+                if (agendamentos[protocolo]) {
+                    console.log('⚠️ Protocolo já existe, gerando novo...');
+                }
+                
+            } while (agendamentos[protocolo] && tentativas < 20);
+            
+            if (tentativas >= 20) {
+                alert('❌ Erro: Não foi possível gerar um protocolo único. Tente novamente em alguns instantes.');
+                return;
+            }
+            
+            console.log('=== NOVO AGENDAMENTO ===');
+            console.log('🎯 Protocolo final gerado:', protocolo);
+            
+            try {
+                // Adicionar ao sistema
+                console.log('🔄 Salvando agendamento...');
+                adicionarAgendamento(protocolo, formData);
+                
+                // Verificação final
+                const verificacaoFinal = carregarAgendamentos();
+                if (!verificacaoFinal[protocolo]) {
+                    throw new Error('Agendamento não foi encontrado após salvamento');
+                }
+                
+                console.log('✅ Agendamento salvo e verificado com sucesso!');
+                console.log('📊 Total de protocolos no sistema:', Object.keys(verificacaoFinal).length);
+                
+                // Mostrar página de confirmação
+                showConfirmationPage(formData, protocolo);
+                
+            } catch (error) {
+                console.error('❌ Erro no processo de agendamento:', error);
+                alert('❌ Erro ao salvar agendamento: ' + error.message + '\n\nTente novamente.');
+                return;
+            }
+        });
+
+        // Submissão do formulário de acompanhamento
+        document.getElementById('acompanharForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const protocoloOriginal = document.getElementById('protocoloBusca').value.trim();
+            
+            if (!protocoloOriginal) {
+                alert('Por favor, digite um protocolo para buscar.');
+                return;
+            }
+            
+            const protocolo = protocoloOriginal.toUpperCase();
+            
+            console.log('=== BUSCA DE PROTOCOLO ===');
+            console.log('🔍 Protocolo digitado:', protocoloOriginal);
+            console.log('🔍 Protocolo formatado:', protocolo);
+            
+            // Recarregar dados mais recentes
+            agendamentos = carregarAgendamentos();
+            
+            console.log('📂 Dados carregados para busca');
+            console.log('📋 Todos os protocolos no sistema:', Object.keys(agendamentos));
+            console.log('📊 Total de agendamentos:', Object.keys(agendamentos).length);
+            
+            // Buscar o agendamento - busca exata primeiro
+            let agendamento = agendamentos[protocolo];
+            let protocoloEncontrado = protocolo;
+            
+            // Se não encontrou, tentar busca case-insensitive
+            if (!agendamento) {
+                console.log('🔍 Busca exata falhou, tentando case-insensitive...');
+                
+                const chaveEncontrada = Object.keys(agendamentos).find(key => 
+                    key.toUpperCase() === protocolo.toUpperCase()
+                );
+                
+                if (chaveEncontrada) {
+                    agendamento = agendamentos[chaveEncontrada];
+                    protocoloEncontrado = chaveEncontrada;
+                    console.log('✅ Protocolo encontrado (case-insensitive):', chaveEncontrada);
+                }
+            } else {
+                console.log('✅ Protocolo encontrado (busca exata):', protocolo);
+            }
+            
+            if (agendamento) {
+                console.log('✅ Agendamento encontrado:', agendamento);
+                showAgendamentoDetails(agendamento);
+            } else {
+                console.log('❌ Agendamento NÃO encontrado');
+                console.log('Protocolos disponíveis:');
+                Object.keys(agendamentos).forEach(key => {
+                    console.log(`- ${key}: ${agendamentos[key].nome} (${agendamentos[key].status})`);
+                });
+                showNotFound();
+            }
+        });
+
+        function showAgendamentoDetails(agendamento) {
+            const dataFormatada = new Date(agendamento.data).toLocaleDateString('pt-BR', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+
+            const statusColor = agendamento.status === 'confirmado' ? 'green' : 'yellow';
+            const statusText = agendamento.status === 'confirmado' ? 'Confirmado' : 'Aguardando Confirmação';
+            const statusIcon = agendamento.status === 'confirmado' ? 
+                '<path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>' :
+                '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>';
+
+            // Primeiro mostrar o resultado da busca na mesma página
+            const resultadoHTML = `
+                <div class="bg-white border border-gray-200 rounded-xl p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-semibold text-gray-800">Consulta Encontrada</h3>
+                        <div class="flex items-center space-x-2 px-4 py-2 bg-${statusColor}-100 rounded-full">
+                            <svg class="w-5 h-5 text-${statusColor}-600" fill="currentColor" viewBox="0 0 20 20">
+                                ${statusIcon}
+                            </svg>
+                            <span class="font-medium text-${statusColor}-800">${statusText}</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                        <div class="flex items-center space-x-3 p-3 bg-blue-50 rounded-lg">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-blue-600 font-medium">Paciente</p>
+                                <p class="font-semibold text-blue-800">${agendamento.nome}</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-3 p-3 bg-green-50 rounded-lg">
+                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-green-600 font-medium">Data</p>
+                                <p class="font-semibold text-green-800">${dataFormatada}</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-3 p-3 bg-purple-50 rounded-lg">
+                            <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-purple-600 font-medium">Horário</p>
+                                <p class="font-semibold text-purple-800">${agendamento.horario}</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-3 p-3 bg-orange-50 rounded-lg">
+                            <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center">
+                                <svg class="w-5 h-5 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-orange-600 font-medium">Modalidade</p>
+                                <p class="font-semibold text-orange-800">${agendamento.modalidade === 'presencial' ? 'Presencial' : 'Online'}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Status Detalhado -->
+                    <div class="bg-${statusColor}-50 border border-${statusColor}-200 rounded-lg p-4 mb-6">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-6 h-6 text-${statusColor}-600 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                ${statusIcon}
+                            </svg>
+                            <div>
+                                <h4 class="font-semibold text-${statusColor}-800 mb-1">Situação da Consulta: ${statusText}</h4>
+                                <p class="text-${statusColor}-700 text-sm">
+                                    ${agendamento.status === 'confirmado' ? 
+                                        'Sua consulta está confirmada! Você receberá um lembrete por WhatsApp 1 dia antes da data agendada.' : 
+                                        'Sua solicitação está sendo analisada. Entraremos em contato em até 24 horas para confirmar a disponibilidade do horário.'
+                                    }
+                                </p>
+                                ${agendamento.status === 'confirmado' ? 
+                                    `<p class="text-${statusColor}-600 text-xs mt-2 font-medium">✓ Agendamento confirmado em ${new Date().toLocaleDateString('pt-BR')}</p>` :
+                                    `<p class="text-${statusColor}-600 text-xs mt-2 font-medium">⏳ Aguardando confirmação desde ${new Date().toLocaleDateString('pt-BR')}</p>`
+                                }
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button onclick="showFullDetails('${agendamento.protocolo}')" class="flex-1 bg-blue-600 text-white py-3 px-4 rounded-lg hover:bg-blue-700 transition-colors flex items-center justify-center space-x-2 font-medium">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                            </svg>
+                            <span>Ver Detalhes Completos</span>
+                        </button>
+                        <a href="https://wa.me/5511978227919" target="_blank" class="flex-1 bg-green-600 text-white py-3 px-4 rounded-lg hover:bg-green-700 transition-colors flex items-center justify-center space-x-2 font-medium">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('resultadoBusca').innerHTML = resultadoHTML;
+            document.getElementById('resultadoBusca').classList.remove('hidden');
+
+            // Criar página completa de acompanhamento
+            const acompanhamentoHTML = `
+                <div class="min-h-screen bg-gray-50">
+                    <header class="gradient-bg text-white py-12">
+                        <div class="container mx-auto px-6">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <button onclick="voltarParaFormulario()" class="p-2 bg-white bg-opacity-20 rounded-full hover:bg-opacity-30 transition-colors">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </button>
+                                    <div>
+                                        <h1 class="text-3xl md:text-4xl font-bold mb-2">Status da Consulta</h1>
+                                        <p class="text-lg opacity-90">Protocolo: ${agendamento.protocolo}</p>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="inline-flex items-center justify-center w-16 h-16 bg-white bg-opacity-20 rounded-full mb-2">
+                                        <div class="text-3xl font-bold text-white">Ψ</div>
+                                    </div>
+                                    <p class="text-sm opacity-90">Dra. Victoria Paixão</p>
+                                </div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <div class="container mx-auto px-6 py-12">
+                        <div class="max-w-4xl mx-auto">
+                            <!-- Status Principal -->
+                            <div class="bg-white rounded-2xl p-8 card-shadow mb-8">
+                                <div class="text-center mb-8">
+                                    <div class="w-20 h-20 bg-${statusColor}-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                        <svg class="w-10 h-10 text-${statusColor}-600" fill="currentColor" viewBox="0 0 20 20">
+                                            ${statusIcon}
+                                        </svg>
+                                    </div>
+                                    <h2 class="text-3xl font-bold text-gray-800 mb-2">${statusText}</h2>
+                                    <p class="text-gray-600">Sua consulta está ${agendamento.status === 'confirmado' ? 'confirmada e agendada' : 'aguardando nossa confirmação'}</p>
+                                </div>
+
+                                <!-- Timeline do Status -->
+                                <div class="relative">
+                                    <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-gray-200"></div>
+                                    
+                                    <!-- Solicitação Recebida -->
+                                    <div class="relative flex items-center mb-6">
+                                        <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center z-10">
+                                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4">
+                                            <h3 class="font-semibold text-gray-800">Solicitação Recebida</h3>
+                                            <p class="text-sm text-gray-600">Sua solicitação foi registrada com sucesso</p>
+                                            <p class="text-xs text-gray-500">Hoje</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Análise -->
+                                    <div class="relative flex items-center mb-6">
+                                        <div class="w-8 h-8 ${agendamento.status === 'confirmado' ? 'bg-green-500' : 'bg-yellow-500'} rounded-full flex items-center justify-center z-10">
+                                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                ${agendamento.status === 'confirmado' ? 
+                                                    '<path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>' :
+                                                    '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>'
+                                                }
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4">
+                                            <h3 class="font-semibold text-gray-800">${agendamento.status === 'confirmado' ? 'Consulta Confirmada' : 'Em Análise'}</h3>
+                                            <p class="text-sm text-gray-600">${agendamento.status === 'confirmado' ? 'Sua consulta foi confirmada e está agendada' : 'Estamos verificando a disponibilidade do horário'}</p>
+                                            <p class="text-xs text-gray-500">${agendamento.status === 'confirmado' ? 'Hoje' : 'Em andamento'}</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Lembrete -->
+                                    <div class="relative flex items-center">
+                                        <div class="w-8 h-8 ${agendamento.status === 'confirmado' ? 'bg-blue-500' : 'bg-gray-300'} rounded-full flex items-center justify-center z-10">
+                                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4">
+                                            <h3 class="font-semibold text-gray-800">Lembrete por WhatsApp</h3>
+                                            <p class="text-sm text-gray-600">${agendamento.status === 'confirmado' ? 'Você receberá um lembrete 1 dia antes' : 'Será enviado após confirmação'}</p>
+                                            <p class="text-xs text-gray-500">${agendamento.status === 'confirmado' ? new Date(new Date(agendamento.data).getTime() - 24*60*60*1000).toLocaleDateString('pt-BR') : 'Pendente'}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Detalhes da Consulta -->
+                            <div class="bg-white rounded-2xl p-8 card-shadow mb-8">
+                                <h3 class="text-2xl font-semibold text-gray-800 mb-6">Detalhes da Consulta</h3>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                    <div class="flex items-center space-x-4 p-4 bg-blue-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-blue-600 font-medium">Paciente</p>
+                                            <p class="text-lg font-semibold text-blue-800">${agendamento.nome}</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4 p-4 bg-green-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-green-600 font-medium">Data</p>
+                                            <p class="text-lg font-semibold text-green-800">${dataFormatada}</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4 p-4 bg-purple-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-purple-600 font-medium">Horário</p>
+                                            <p class="text-lg font-semibold text-purple-800">${agendamento.horario}</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4 p-4 bg-orange-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-orange-600 font-medium">Modalidade</p>
+                                            <p class="text-lg font-semibold text-orange-800">${agendamento.modalidade === 'presencial' ? 'Presencial' : 'Online'}</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                ${agendamento.modalidade === 'presencial' ? `
+                                    <div class="bg-gray-50 rounded-lg p-4 mb-6">
+                                        <h4 class="font-medium text-gray-800 mb-2">📍 Endereço do Consultório</h4>
+                                        <p class="text-gray-600">Rua Constantino Dias Lopes, 50</p>
+                                        <p class="text-gray-600">Taboão da Serra - SP</p>
+                                        <p class="text-sm text-gray-500 mt-2">Chegue 10 minutos antes do horário agendado</p>
+                                    </div>
+                                ` : `
+                                    <div class="bg-gray-50 rounded-lg p-4 mb-6">
+                                        <h4 class="font-medium text-gray-800 mb-2">💻 Consulta Online</h4>
+                                        <p class="text-gray-600">O link da videochamada será enviado por WhatsApp junto com o lembrete</p>
+                                        <p class="text-sm text-gray-500 mt-2">Teste sua conexão e câmera antes da consulta</p>
+                                    </div>
+                                `}
+                            </div>
+
+                            <!-- Informações Importantes -->
+                            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                                <!-- Política de Cancelamento -->
+                                <div class="bg-white rounded-2xl p-6 card-shadow">
+                                    <div class="flex items-center space-x-3 mb-4">
+                                        <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-5 h-5 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <h3 class="text-lg font-semibold text-gray-800">Política de Cancelamento</h3>
+                                    </div>
+                                    <ul class="space-y-2 text-gray-600">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-green-500 mt-1">✓</span>
+                                            <span>Cancelamento com mais de 24h: <strong>Sem cobrança</strong></span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-yellow-500 mt-1">⚠</span>
+                                            <span>Cancelamento com menos de 24h: <strong>50% do valor</strong></span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-red-500 mt-1">✗</span>
+                                            <span>Não comparecimento: <strong>Cobrança integral</strong></span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Contato -->
+                                <div class="bg-white rounded-2xl p-6 card-shadow">
+                                    <div class="flex items-center space-x-3 mb-4">
+                                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                            </svg>
+                                        </div>
+                                        <h3 class="text-lg font-semibold text-gray-800">Precisa de Ajuda?</h3>
+                                    </div>
+                                    <p class="text-gray-600 mb-4">Entre em contato conosco para dúvidas ou alterações:</p>
+                                    <div class="space-y-2">
+                                        <p class="text-sm text-gray-600">📱 WhatsApp: (11) 97822-7919</p>
+                                        <p class="text-sm text-gray-600">📧 Email: victoria.paixao@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botões de Ação -->
+                            <div class="bg-white rounded-2xl p-6 card-shadow">
+                                <div class="flex flex-col sm:flex-row gap-4">
+                                    <button onclick="cancelarConsulta('${agendamento.protocolo}')" class="flex-1 bg-red-600 text-white py-4 px-6 rounded-lg hover:bg-red-700 transition-colors flex items-center justify-center space-x-2 font-semibold">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Cancelar Consulta</span>
+                                    </button>
+                                    <a href="https://wa.me/5511978227919" target="_blank" class="flex-1 bg-green-600 text-white py-4 px-6 rounded-lg hover:bg-green-700 transition-colors flex items-center justify-center space-x-2 font-semibold">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                                        </svg>
+                                        <span>Contato WhatsApp</span>
+                                    </a>
+                                    <button onclick="window.print()" class="flex-1 bg-blue-600 text-white py-4 px-6 rounded-lg hover:bg-blue-700 transition-colors flex items-center justify-center space-x-2 font-semibold">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M5 4v3H4a2 2 0 00-2 2v3a2 2 0 002 2h1v2a2 2 0 002 2h6a2 2 0 002-2v-2h1a2 2 0 002-2V9a2 2 0 00-2-2h-1V4a2 2 0 00-2-2H7a2 2 0 00-2 2zm8 0H7v3h6V4zM5 14H4v-2h1v2zm1 0v2h8v-2H6zm9 0h1v-2h-1v2z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Imprimir</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.body.innerHTML = acompanhamentoHTML;
+        }
+
+        function showNotFound() {
+            const resultadoHTML = `
+                <div class="bg-white border border-gray-200 rounded-xl p-6 text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Agendamento não encontrado</h3>
+                    <p class="text-gray-600 mb-4">Verifique se o número do protocolo está correto ou entre em contato conosco.</p>
+                    <a href="https://wa.me/5511978227919" target="_blank" class="inline-flex items-center space-x-2 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                        </svg>
+                        <span>Contato WhatsApp</span>
+                    </a>
+                </div>
+            `;
+
+            document.getElementById('resultadoBusca').innerHTML = resultadoHTML;
+            document.getElementById('resultadoBusca').classList.remove('hidden');
+        }
+
+        function cancelarConsulta(protocolo) {
+            if (confirm('Tem certeza que deseja cancelar esta consulta? Dependendo do prazo, poderá haver cobrança conforme nossa política de cancelamento.')) {
+                alert('Consulta cancelada com sucesso! Você receberá uma confirmação por email.');
+                // Aqui seria feita a requisição para cancelar no servidor
+                document.getElementById('resultadoBusca').classList.add('hidden');
+                document.getElementById('protocoloBusca').value = '';
+            }
+        }
+
+        function showConfirmationPage(data, protocolo) {
+            const dataFormatada = new Date(data.data).toLocaleDateString('pt-BR', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+
+            const confirmationHTML = `
+                <div class="min-h-screen bg-gray-50">
+                    <header class="gradient-bg text-white py-12">
+                        <div class="container mx-auto px-6 text-center">
+                            <div class="mb-4">
+                                <div class="inline-flex items-center justify-center w-20 h-20 bg-white bg-opacity-20 rounded-full mb-4">
+                                    <div class="text-4xl font-bold text-white">Ψ</div>
+                                </div>
+                            </div>
+                            <h1 class="text-3xl md:text-4xl font-bold mb-2">Consulta Agendada!</h1>
+                            <p class="text-lg opacity-90">Dra. Victoria Paixão - Clínica de Psicologia</p>
+                        </div>
+                    </header>
+
+                    <div class="container mx-auto px-6 py-12">
+                        <div class="max-w-2xl mx-auto">
+                            <div class="bg-white rounded-2xl p-8 card-shadow mb-8">
+                                <div class="text-center mb-8">
+                                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                        <svg class="w-10 h-10 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </div>
+                                    <h2 class="text-2xl font-bold text-gray-800 mb-2">Agendamento Confirmado</h2>
+                                    <p class="text-gray-600">Sua solicitação foi recebida com sucesso</p>
+                                </div>
+
+                                <div class="bg-blue-50 rounded-xl p-6 mb-6">
+                                    <h3 class="text-lg font-semibold text-blue-800 mb-4">Detalhes da Consulta</h3>
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                        <div class="flex items-center space-x-3">
+                                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                                <svg class="w-4 h-4 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <p class="text-sm text-blue-600">Paciente</p>
+                                                <p class="font-medium text-blue-800">${data.nome}</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-center space-x-3">
+                                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                                <svg class="w-4 h-4 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <p class="text-sm text-blue-600">Data</p>
+                                                <p class="font-medium text-blue-800">${dataFormatada}</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-center space-x-3">
+                                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                                <svg class="w-4 h-4 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <p class="text-sm text-blue-600">Horário</p>
+                                                <p class="font-medium text-blue-800">${data.horario}</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-center space-x-3">
+                                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                                <svg class="w-4 h-4 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                                                </svg>
+                                            </div>
+                                            <div>
+                                                <p class="text-sm text-blue-600">Modalidade</p>
+                                                <p class="font-medium text-blue-800">${data.modalidade === 'presencial' ? 'Presencial' : 'Online'}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bg-red-50 border-2 border-red-200 rounded-lg p-6 mb-6">
+                                    <div class="flex items-start space-x-3 mb-4">
+                                        <svg class="w-6 h-6 text-red-600 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <div>
+                                            <h3 class="font-bold text-red-800 text-lg mb-2">⚠️ IMPORTANTE: Guarde este protocolo!</h3>
+                                            <p class="text-red-700 font-medium">Anote ou tire uma foto deste número. Você precisará dele para acompanhar sua consulta.</p>
+                                        </div>
+                                    </div>
+                                    <div class="bg-white rounded-lg p-4 border-2 border-red-300">
+                                        <div class="flex items-center justify-between">
+                                            <div>
+                                                <p class="text-sm text-red-600 font-medium">Número do Protocolo</p>
+                                                <p class="text-2xl font-bold text-red-800" id="protocoloNumero">${protocolo}</p>
+                                            </div>
+                                            <button onclick="copyProtocol('${protocolo}', event)" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors flex items-center space-x-2">
+                                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                                    <path d="M8 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z"/>
+                                                    <path d="M6 3a2 2 0 00-2 2v11a2 2 0 002 2h8a2 2 0 002-2V5a2 2 0 00-2-2 3 3 0 01-3 3H9a3 3 0 01-3-3z"/>
+                                                </svg>
+                                                <span>Copiar</span>
+                                            </button>
+                                        </div>
+                                        <div class="mt-3 pt-3 border-t border-red-200">
+                                            <p class="text-sm text-red-600">Data da Solicitação: <span class="font-medium">${new Date().toLocaleDateString('pt-BR')}</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="border-l-4 border-blue-500 pl-4 mb-6">
+                                    <h3 class="font-semibold text-gray-800 mb-2">Próximos Passos</h3>
+                                    <ul class="space-y-2 text-gray-600">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-blue-500 mt-1">•</span>
+                                            <span>Entraremos em contato em até 24 horas para confirmar o agendamento</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-blue-500 mt-1">•</span>
+                                            <span>Você receberá um lembrete 1 dia antes da consulta</span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-blue-500 mt-1">•</span>
+                                            <span>Use o protocolo <strong>${protocolo}</strong> para acompanhar seu agendamento</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6">
+                                    <h3 class="font-medium text-yellow-800 mb-2">Precisa de ajuda?</h3>
+                                    <p class="text-sm text-yellow-700 mb-3">Entre em contato conosco pelo WhatsApp:</p>
+                                    <a href="https://wa.me/5511978227919" target="_blank" class="inline-flex items-center space-x-2 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                                        </svg>
+                                        <span>(11) 97822-7919</span>
+                                    </a>
+                                </div>
+
+                                <div class="flex flex-col sm:flex-row gap-4">
+                                    <button onclick="window.print()" class="flex-1 bg-blue-600 text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors flex items-center justify-center space-x-2">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M5 4v3H4a2 2 0 00-2 2v3a2 2 0 002 2h1v2a2 2 0 002 2h6a2 2 0 002-2v-2h1a2 2 0 002-2V9a2 2 0 00-2-2h-1V4a2 2 0 00-2-2H7a2 2 0 00-2 2zm8 0H7v3h6V4zM5 14H4v-2h1v2zm1 0v2h8v-2H6zm9 0h1v-2h-1v2z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Imprimir Comprovante</span>
+                                    </button>
+                                    <button onclick="goBackToForm()" class="flex-1 bg-gray-600 text-white py-3 px-6 rounded-lg hover:bg-gray-700 transition-colors flex items-center justify-center space-x-2">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Novo Agendamento</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.body.innerHTML = confirmationHTML;
+        }
+
+        function goBackToForm() {
+            location.reload();
+        }
+
+        function copyProtocol(protocolo, event) {
+            console.log('🔄 Copiando protocolo:', protocolo);
+            
+            // Usar o protocolo passado como parâmetro
+            const protocoloParaCopiar = protocolo;
+            
+            navigator.clipboard.writeText(protocoloParaCopiar).then(function() {
+                console.log('✅ Protocolo copiado com sucesso:', protocoloParaCopiar);
+                
+                // Feedback visual - usar o event passado como parâmetro
+                const button = event ? event.target.closest('button') : document.querySelector(`button[onclick*="${protocolo}"]`);
+                
+                if (button) {
+                    const originalText = button.innerHTML;
+                    button.innerHTML = `
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                        <span>Copiado!</span>
+                    `;
+                    button.classList.remove('bg-red-600', 'hover:bg-red-700');
+                    button.classList.add('bg-green-600');
+                    
+                    setTimeout(() => {
+                        button.innerHTML = originalText;
+                        button.classList.remove('bg-green-600');
+                        button.classList.add('bg-red-600', 'hover:bg-red-700');
+                    }, 2000);
+                }
+                
+                // Mostrar também um alert de confirmação
+                alert(`✅ Protocolo copiado!\n\n${protocoloParaCopiar}\n\nO número foi copiado para sua área de transferência.`);
+                
+            }).catch(function(error) {
+                console.error('❌ Erro ao copiar protocolo:', error);
+                alert(`Protocolo: ${protocoloParaCopiar}\n\nCopie este número manualmente!\n\n(Erro: ${error.message})`);
+            });
+        }
+
+        function voltarParaFormulario() {
+            location.reload();
+        }
+
+        // Funções de teste para protocolos
+        function testarProtocolo(protocolo) {
+            document.getElementById('protocoloBusca').value = protocolo;
+            console.log('Protocolo de teste inserido:', protocolo);
+        }
+
+        function mostrarTodosProtocolos() {
+            agendamentos = carregarAgendamentos();
+            console.log('=== TODOS OS PROTOCOLOS DISPONÍVEIS ===');
+            Object.keys(agendamentos).forEach(protocolo => {
+                console.log(`${protocolo}: ${agendamentos[protocolo].nome} - ${agendamentos[protocolo].status}`);
+            });
+            
+            // Mostrar também no alert para facilitar
+            const lista = Object.keys(agendamentos).map(protocolo => 
+                `${protocolo}: ${agendamentos[protocolo].nome}`
+            ).join('\n');
+            
+            alert('Protocolos disponíveis:\n\n' + lista + '\n\nVeja o console (F12) para mais detalhes.');
+        }
+
+        function criarAgendamentoTeste() {
+            console.log('🧪 Criando agendamento de teste...');
+            
+            // Recarregar dados atuais
+            agendamentos = carregarAgendamentos();
+            
+            // Gerar protocolo único
+            let protocolo;
+            let tentativas = 0;
+            
+            do {
+                const timestamp = Date.now().toString();
+                const random = Math.floor(Math.random() * 10000).toString().padStart(4, '0');
+                protocolo = 'PSI' + timestamp.slice(-6) + random.slice(-3);
+                tentativas++;
+                
+                console.log(`🎲 Gerando protocolo de teste (${tentativas}): ${protocolo}`);
+                
+            } while (agendamentos[protocolo] && tentativas < 20);
+            
+            if (tentativas >= 20) {
+                alert('❌ Erro: Não foi possível gerar um protocolo único após 20 tentativas.');
+                return;
+            }
+            
+            const dadosTeste = {
+                nome: `Usuário Teste ${Math.floor(Math.random() * 1000)}`,
+                telefone: '(11) 99999-9999',
+                email: 'teste@email.com',
+                data: '2024-02-15',
+                horario: '14:00',
+                modalidade: Math.random() > 0.5 ? 'presencial' : 'online',
+                motivo: 'Agendamento criado para teste do sistema'
+            };
+            
+            try {
+                console.log('🔄 Adicionando agendamento de teste...');
+                adicionarAgendamento(protocolo, dadosTeste);
+                
+                // Verificar se foi realmente salvo
+                const verificacao = carregarAgendamentos();
+                if (verificacao[protocolo]) {
+                    console.log('✅ Agendamento de teste criado e verificado!');
+                    alert(`✅ Agendamento de teste criado com sucesso!\n\nProtocolo: ${protocolo}\nNome: ${dadosTeste.nome}\nModalidade: ${dadosTeste.modalidade}\n\nO protocolo foi inserido no campo de busca. Clique em "Consultar Agendamento" para testar!`);
+                    document.getElementById('protocoloBusca').value = protocolo;
+                } else {
+                    throw new Error('Agendamento não foi encontrado após criação');
+                }
+                
+            } catch (error) {
+                console.error('❌ Erro ao criar agendamento de teste:', error);
+                alert('❌ Erro ao criar agendamento de teste: ' + error.message);
+            }
+        }
+
+        function limparTodosAgendamentos() {
+            if (confirm('⚠️ Tem certeza que deseja limpar TODOS os agendamentos?\n\nEsta ação não pode ser desfeita!\n\nIsso irá remover todos os protocolos criados e restaurar apenas os exemplos padrão.')) {
+                try {
+                    console.log('🗑️ Limpando todos os agendamentos...');
+                    
+                    // Remover dados do localStorage
+                    localStorage.removeItem('agendamentos');
+                    
+                    // Recriar dados padrão
+                    agendamentos = criarDadosIniciais();
+                    
+                    console.log('✅ Agendamentos limpos e dados padrão restaurados');
+                    console.log('📋 Protocolos disponíveis:', Object.keys(agendamentos));
+                    
+                    alert('🗑️ Todos os agendamentos foram limpos com sucesso!\n\n✅ Protocolos padrão restaurados:\n• PSI123456 (Maria Silva)\n• PSI789012 (João Santos)\n\nVocê pode usar estes protocolos para testar a busca.');
+                    
+                    // Limpar campo de busca
+                    document.getElementById('protocoloBusca').value = '';
+                    
+                    // Esconder resultado se estiver visível
+                    document.getElementById('resultadoBusca').classList.add('hidden');
+                    
+                } catch (error) {
+                    console.error('❌ Erro ao limpar agendamentos:', error);
+                    alert('❌ Erro ao limpar agendamentos: ' + error.message);
+                }
+            }
+        }
+
+        function showFullDetails(protocolo) {
+            console.log('Buscando detalhes completos para protocolo:', protocolo);
+            // Recarregar dados do localStorage
+            agendamentos = carregarAgendamentos();
+            const agendamento = agendamentos[protocolo];
+            console.log('Agendamento encontrado para detalhes:', agendamento);
+            if (agendamento) {
+                showFullAgendamentoPage(agendamento);
+            } else {
+                console.error('Agendamento não encontrado para protocolo:', protocolo);
+                alert('Erro: Agendamento não encontrado!');
+            }
+        }
+
+        function showFullAgendamentoPage(agendamento) {
+            const dataFormatada = new Date(agendamento.data).toLocaleDateString('pt-BR', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+
+            const statusColor = agendamento.status === 'confirmado' ? 'green' : 'yellow';
+            const statusText = agendamento.status === 'confirmado' ? 'Confirmado' : 'Aguardando Confirmação';
+            const statusIcon = agendamento.status === 'confirmado' ? 
+                '<path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>' :
+                '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>';
+
+            // Criar página completa de acompanhamento
+            const acompanhamentoHTML = `
+                <div class="min-h-screen bg-gray-50">
+                    <header class="gradient-bg text-white py-12">
+                        <div class="container mx-auto px-6">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <button onclick="voltarParaFormulario()" class="p-2 bg-white bg-opacity-20 rounded-full hover:bg-opacity-30 transition-colors">
+                                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd"/>
+                                        </svg>
+                                    </button>
+                                    <div>
+                                        <h1 class="text-3xl md:text-4xl font-bold mb-2">Status da Consulta</h1>
+                                        <p class="text-lg opacity-90">Protocolo: ${agendamento.protocolo}</p>
+                                    </div>
+                                </div>
+                                <div class="text-center">
+                                    <div class="inline-flex items-center justify-center w-16 h-16 bg-white bg-opacity-20 rounded-full mb-2">
+                                        <div class="text-3xl font-bold text-white">Ψ</div>
+                                    </div>
+                                    <p class="text-sm opacity-90">Dra. Victoria Paixão</p>
+                                </div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <div class="container mx-auto px-6 py-12">
+                        <div class="max-w-4xl mx-auto">
+                            <!-- Status Principal -->
+                            <div class="bg-white rounded-2xl p-8 card-shadow mb-8">
+                                <div class="text-center mb-8">
+                                    <div class="w-20 h-20 bg-${statusColor}-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                        <svg class="w-10 h-10 text-${statusColor}-600" fill="currentColor" viewBox="0 0 20 20">
+                                            ${statusIcon}
+                                        </svg>
+                                    </div>
+                                    <h2 class="text-3xl font-bold text-gray-800 mb-2">${statusText}</h2>
+                                    <p class="text-gray-600">Sua consulta está ${agendamento.status === 'confirmado' ? 'confirmada e agendada' : 'aguardando nossa confirmação'}</p>
+                                </div>
+
+                                <!-- Timeline do Status -->
+                                <div class="relative">
+                                    <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-gray-200"></div>
+                                    
+                                    <!-- Solicitação Recebida -->
+                                    <div class="relative flex items-center mb-6">
+                                        <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center z-10">
+                                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4">
+                                            <h3 class="font-semibold text-gray-800">Solicitação Recebida</h3>
+                                            <p class="text-sm text-gray-600">Sua solicitação foi registrada com sucesso</p>
+                                            <p class="text-xs text-gray-500">Hoje</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Análise -->
+                                    <div class="relative flex items-center mb-6">
+                                        <div class="w-8 h-8 ${agendamento.status === 'confirmado' ? 'bg-green-500' : 'bg-yellow-500'} rounded-full flex items-center justify-center z-10">
+                                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                ${agendamento.status === 'confirmado' ? 
+                                                    '<path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>' :
+                                                    '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>'
+                                                }
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4">
+                                            <h3 class="font-semibold text-gray-800">${agendamento.status === 'confirmado' ? 'Consulta Confirmada' : 'Em Análise'}</h3>
+                                            <p class="text-sm text-gray-600">${agendamento.status === 'confirmado' ? 'Sua consulta foi confirmada e está agendada' : 'Estamos verificando a disponibilidade do horário'}</p>
+                                            <p class="text-xs text-gray-500">${agendamento.status === 'confirmado' ? 'Hoje' : 'Em andamento'}</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Lembrete -->
+                                    <div class="relative flex items-center">
+                                        <div class="w-8 h-8 ${agendamento.status === 'confirmado' ? 'bg-blue-500' : 'bg-gray-300'} rounded-full flex items-center justify-center z-10">
+                                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                            </svg>
+                                        </div>
+                                        <div class="ml-4">
+                                            <h3 class="font-semibold text-gray-800">Lembrete por WhatsApp</h3>
+                                            <p class="text-sm text-gray-600">${agendamento.status === 'confirmado' ? 'Você receberá um lembrete 1 dia antes' : 'Será enviado após confirmação'}</p>
+                                            <p class="text-xs text-gray-500">${agendamento.status === 'confirmado' ? new Date(new Date(agendamento.data).getTime() - 24*60*60*1000).toLocaleDateString('pt-BR') : 'Pendente'}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Detalhes da Consulta -->
+                            <div class="bg-white rounded-2xl p-8 card-shadow mb-8">
+                                <h3 class="text-2xl font-semibold text-gray-800 mb-6">Detalhes da Consulta</h3>
+                                
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                                    <div class="flex items-center space-x-4 p-4 bg-blue-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-blue-600 font-medium">Paciente</p>
+                                            <p class="text-lg font-semibold text-blue-800">${agendamento.nome}</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4 p-4 bg-green-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-green-600 font-medium">Data</p>
+                                            <p class="text-lg font-semibold text-green-800">${dataFormatada}</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4 p-4 bg-purple-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-purple-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-purple-600 font-medium">Horário</p>
+                                            <p class="text-lg font-semibold text-purple-800">${agendamento.horario}</p>
+                                        </div>
+                                    </div>
+
+                                    <div class="flex items-center space-x-4 p-4 bg-orange-50 rounded-lg">
+                                        <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-6 h-6 text-orange-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-sm text-orange-600 font-medium">Modalidade</p>
+                                            <p class="text-lg font-semibold text-orange-800">${agendamento.modalidade === 'presencial' ? 'Presencial' : 'Online'}</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                ${agendamento.modalidade === 'presencial' ? `
+                                    <div class="bg-gray-50 rounded-lg p-4 mb-6">
+                                        <h4 class="font-medium text-gray-800 mb-2">📍 Endereço do Consultório</h4>
+                                        <p class="text-gray-600">Rua Constantino Dias Lopes, 50</p>
+                                        <p class="text-gray-600">Taboão da Serra - SP</p>
+                                        <p class="text-sm text-gray-500 mt-2">Chegue 10 minutos antes do horário agendado</p>
+                                    </div>
+                                ` : `
+                                    <div class="bg-gray-50 rounded-lg p-4 mb-6">
+                                        <h4 class="font-medium text-gray-800 mb-2">💻 Consulta Online</h4>
+                                        <p class="text-gray-600">O link da videochamada será enviado por WhatsApp junto com o lembrete</p>
+                                        <p class="text-sm text-gray-500 mt-2">Teste sua conexão e câmera antes da consulta</p>
+                                    </div>
+                                `}
+                            </div>
+
+                            <!-- Informações Importantes -->
+                            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                                <!-- Política de Cancelamento -->
+                                <div class="bg-white rounded-2xl p-6 card-shadow">
+                                    <div class="flex items-center space-x-3 mb-4">
+                                        <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-5 h-5 text-red-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+                                            </svg>
+                                        </div>
+                                        <h3 class="text-lg font-semibold text-gray-800">Política de Cancelamento</h3>
+                                    </div>
+                                    <ul class="space-y-2 text-gray-600">
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-green-500 mt-1">✓</span>
+                                            <span>Cancelamento com mais de 24h: <strong>Sem cobrança</strong></span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-yellow-500 mt-1">⚠</span>
+                                            <span>Cancelamento com menos de 24h: <strong>50% do valor</strong></span>
+                                        </li>
+                                        <li class="flex items-start space-x-2">
+                                            <span class="text-red-500 mt-1">✗</span>
+                                            <span>Não comparecimento: <strong>Cobrança integral</strong></span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <!-- Contato -->
+                                <div class="bg-white rounded-2xl p-6 card-shadow">
+                                    <div class="flex items-center space-x-3 mb-4">
+                                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center">
+                                            <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 20 20">
+                                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                            </svg>
+                                        </div>
+                                        <h3 class="text-lg font-semibold text-gray-800">Precisa de Ajuda?</h3>
+                                    </div>
+                                    <p class="text-gray-600 mb-4">Entre em contato conosco para dúvidas ou alterações:</p>
+                                    <div class="space-y-2">
+                                        <p class="text-sm text-gray-600">📱 WhatsApp: (11) 97822-7919</p>
+                                        <p class="text-sm text-gray-600">📧 Email: victoria.paixao@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botões de Ação -->
+                            <div class="bg-white rounded-2xl p-6 card-shadow">
+                                <div class="flex flex-col sm:flex-row gap-4">
+                                    <button onclick="cancelarConsulta('${agendamento.protocolo}')" class="flex-1 bg-red-600 text-white py-4 px-6 rounded-lg hover:bg-red-700 transition-colors flex items-center justify-center space-x-2 font-semibold">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Cancelar Consulta</span>
+                                    </button>
+                                    <a href="https://wa.me/5511978227919" target="_blank" class="flex-1 bg-green-600 text-white py-4 px-6 rounded-lg hover:bg-green-700 transition-colors flex items-center justify-center space-x-2 font-semibold">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.106"/>
+                                        </svg>
+                                        <span>Contato WhatsApp</span>
+                                    </a>
+                                    <button onclick="window.print()" class="flex-1 bg-blue-600 text-white py-4 px-6 rounded-lg hover:bg-blue-700 transition-colors flex items-center justify-center space-x-2 font-semibold">
+                                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M5 4v3H4a2 2 0 00-2 2v3a2 2 0 002 2h1v2a2 2 0 002 2h6a2 2 0 002-2v-2h1a2 2 0 002-2V9a2 2 0 00-2-2h-1V4a2 2 0 00-2-2H7a2 2 0 00-2 2zm8 0H7v3h6V4zM5 14H4v-2h1v2zm1 0v2h8v-2H6zm9 0h1v-2h-1v2z" clip-rule="evenodd"/>
+                                        </svg>
+                                        <span>Imprimir</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.body.innerHTML = acompanhamentoHTML;
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'979a8f8665adcada',t:'MTc1Njk1ODIyNC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
